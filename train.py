@@ -12,9 +12,9 @@ model=LogisticRegression(max_iter=200, C=0.02)
 model.fit(X_train,y_train)
 acc=accuracy_score(y_test,model.predict(X_test))
 
-joblib.dump(model,"model.joblib")
+joblib.dump(model,"metrics.joblib")
 
-with open ("metrics.txt","w") as f:
+with open ("model.txt","w") as f:
     f.write(f"accuracy: {acc:.4f}\n")
 
 print(f"Accuracy: {acc:.4f}")
